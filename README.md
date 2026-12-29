@@ -78,9 +78,9 @@
 
 • `Operating Systems` • `Computer Networks` • `Database Management` • `Software Engineering`
 
-• `Object Oriented Programming` • `Data Structures` • `Dynamic Programming` • `Distributed Systems`
+• `Object Oriented Programming` • `Data Structures` • `Dynamic Programming` • `Distributed Systems` • `System Design`
 
-• `Digital Logic` • `Computer Organization & Architecture`  • `Automata Theory`  • `Compiler Design`
+• `Digital Logic` • `Computer Organization & Architecture`  • `Automata Theory`  • `Compiler Design` • `Discrete Structure`
 
 ----
 
